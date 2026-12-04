@@ -1,0 +1,178 @@
+.barra {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  width: var(--largura-barra-lateral);
+  height: 100vh;
+  flex-shrink: 0;
+  padding: 40px 20px 28px;
+  overflow-y: auto;
+  background: var(--cor-barra-lateral);
+  border-right: 1px solid var(--cor-borda);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 14px;
+  color: var(--cor-texto-marca);
+}
+
+.marca:hover {
+  text-decoration: none;
+}
+
+.marcaTexto {
+  font-family: var(--fonte-serifa);
+  font-size: 24px;
+  font-weight: var(--fonte-peso-medium);
+  line-height: 1.1;
+}
+
+.marcaTexto em {
+  display: block;
+  font-size: var(--texto-14);
+  font-weight: var(--fonte-peso-regular);
+  color: var(--cor-texto-secundario);
+}
+
+.navegacao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  border-radius: var(--raio-botao);
+  font-size: var(--texto-14);
+  font-weight: var(--fonte-peso-medium);
+  color: var(--cor-texto-secundario);
+}
+
+.nav:hover {
+  text-decoration: none;
+  background: var(--cor-superficie-suave);
+}
+
+.ativo {
+  background: var(--cor-nav-ativo);
+  color: var(--cor-nav-ativo-texto);
+  font-weight: var(--fonte-peso-semibold);
+}
+
+.admin {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-left: 14px;
+}
+
+.sobretitulo {
+  margin-bottom: 4px;
+  font-size: var(--texto-10);
+  font-weight: var(--fonte-peso-semibold);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--cor-texto-suave);
+}
+
+.linkAdmin {
+  font-size: var(--texto-12);
+  color: var(--cor-texto-secundario);
+}
+
+.linkAdminAtivo {
+  color: var(--cor-nav-ativo-texto);
+  font-weight: var(--fonte-peso-semibold);
+}
+
+/* Empurra tema e conta para o fim da barra. */
+.rodape {
+  margin-top: auto;
+}
+
+/* Nó 2:52 */
+.conta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 14px;
+  border-radius: var(--raio-cartao);
+  background: var(--cor-superficie-suave);
+}
+
+.contaCabecalho {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contaNome {
+  font-size: var(--texto-12);
+  font-weight: var(--fonte-peso-semibold);
+  color: var(--cor-texto-marca);
+}
+
+.contaDetalhe {
+  font-size: var(--texto-10);
+  color: var(--cor-texto-secundario);
+  word-break: break-word;
+}
+
+.contaAcoes {
+  display: flex;
+  gap: 6px;
+  font-size: var(--texto-12);
+  font-weight: var(--fonte-peso-semibold);
+}
+
+.sair {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: var(--texto-12);
+  font-weight: var(--fonte-peso-semibold);
+  color: var(--cor-acao);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .barra {
+    position: static;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border-right: 0;
+    border-bottom: 1px solid var(--cor-borda);
+  }
+
+  .navegacao {
+    flex-direction: row;
+  }
+
+  .admin {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left: 0;
+  }
+
+  .rodape {
+    margin-top: 0;
+  }
+
+  .conta {
+    width: 100%;
+  }
+}

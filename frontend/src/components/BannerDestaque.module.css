@@ -1,0 +1,47 @@
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  min-height: 280px;
+  padding: 28px 70px 28px 36px;
+  border-radius: var(--raio-banner);
+  background: var(--cor-superficie-destaque);
+}
+
+.texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.sobretitulo {
+  font-size: var(--texto-10);
+  font-weight: var(--fonte-peso-semibold);
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--cor-texto-secundario);
+}
+
+.titulo {
+  max-width: 520px;
+  font-family: var(--fonte-serifa);
+  font-size: var(--texto-36);
+  font-weight: var(--fonte-peso-regular);
+  line-height: 1.18;
+  color: var(--cor-texto-marca);
+}
+
+.descricao {
+  font-size: var(--texto-13);
+  color: var(--cor-texto-secundario);
+}
+
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    padding: 28px;
+  }
+}

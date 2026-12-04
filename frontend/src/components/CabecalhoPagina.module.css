@@ -1,0 +1,32 @@
+.cabecalho {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-bloco);
+  flex-wrap: wrap;
+}
+
+.textos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 220px;
+}
+
+.titulo {
+  font-size: var(--texto-32);
+  font-weight: var(--fonte-peso-semibold);
+  color: var(--cor-texto-titulo);
+  line-height: 1.4;
+}
+
+.subtitulo {
+  font-size: var(--texto-14);
+  color: var(--cor-texto-suave);
+}
+
+.acoes {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-item);
+}

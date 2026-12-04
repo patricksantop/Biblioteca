@@ -1,0 +1,111 @@
+/* Tokens do design system (ver DESIGN_SYSTEM.md). Nenhum hex fora deste arquivo. */
+:root {
+  color-scheme: light;
+
+  /* Fundos e superfícies */
+  --cor-fundo: #fbfbf8;
+  --cor-barra-lateral: #f3f3f0;
+  --cor-borda: #e7e8e3;
+  --cor-superficie-destaque: #e6ede7;
+  --cor-superficie-suave: #e9ede7;
+  --cor-campo: #f0f1ed;
+  --cor-nav-ativo: #e0e8e1;
+  --cor-superficie: #ffffff; /* cartões, tabelas, botão claro */
+
+  /* Texto */
+  --cor-texto-titulo: #202522;
+  --cor-texto: #2b312c;
+  --cor-texto-secundario: #5f6b59;
+  --cor-texto-suave: #767d75;
+  --cor-texto-marca: #253e32;
+  --cor-nav-ativo-texto: #254e37;
+  --cor-texto-sucesso: #41623d;
+
+  /* Ação */
+  --cor-acao: #0066cc;
+  --cor-acao-hover: #0057ad;
+  --cor-sobre-acao: #ffffff;
+  --cor-foco: rgba(0, 102, 204, 0.35);
+
+  /* Alertas (fora do Figma: atraso e erros) */
+  --cor-perigo: #a8432c;
+  --cor-perigo-suave: #f7e6e0;
+  --cor-alerta-sucesso-suave: #e3ede1;
+
+  /* Progresso */
+  --cor-progresso-trilha: #ced9ca;
+  --cor-progresso: #537353;
+
+  /* Tipografia */
+  --fonte-ui: "Inter", system-ui, sans-serif;
+  --fonte-serifa: "Lora", Georgia, serif;
+  --fonte-peso-regular: 400;
+  --fonte-peso-medium: 500;
+  --fonte-peso-semibold: 600;
+  --texto-10: 10px;
+  --texto-11: 11px;
+  --texto-12: 12px;
+  --texto-13: 13px;
+  --texto-14: 14px;
+  --texto-17: 17px;
+  --texto-21: 21px;
+  --texto-32: 32px;
+  --texto-36: 36px;
+  --texto-38: 38px;
+  --sobretitulo-espacamento: 1.5px;
+
+  /* Espaçamento e layout */
+  --largura-barra-lateral: 224px;
+  --largura-conteudo: 1120px;
+  --margem-principal: 38px 48px 36px;
+  --espaco-secao: 28px;
+  --espaco-bloco: 20px;
+  --espaco-item: 12px;
+
+  /* Raios e sombras */
+  --raio-capa: 3px;
+  --raio-progresso: 4px;
+  --raio-botao: 9px;
+  --raio-campo: 10px;
+  --raio-cartao: 12px;
+  --raio-banner: 16px;
+  --sombra-capa: 1px 5px 10px rgba(24, 42, 32, 0.14);
+  --sombra-janela: 0 20px 50px rgba(24, 42, 32, 0.18);
+}
+
+/* Tema escuro: mesmos nomes, outros valores. Capas dos livros mantêm as cores. */
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+
+  --cor-fundo: #141816;
+  --cor-barra-lateral: #1a1f1c;
+  --cor-borda: #2b322e;
+  --cor-superficie: #1d2320;
+  --cor-superficie-destaque: #1f2a24;
+  --cor-superficie-suave: #25302a;
+  --cor-campo: #222925;
+  --cor-nav-ativo: #2a3a30;
+
+  --cor-texto-titulo: #eef1ec;
+  --cor-texto: #dfe4dd;
+  --cor-texto-secundario: #aab5a5;
+  --cor-texto-suave: #8f988c;
+  --cor-texto-marca: #cfe0cf;
+  --cor-nav-ativo-texto: #bfe0c6;
+  --cor-texto-sucesso: #9fd09c;
+
+  --cor-acao: #5aa2f0;
+  --cor-acao-hover: #7ab6f5;
+  --cor-sobre-acao: #0b1622;
+  --cor-foco: rgba(90, 162, 240, 0.45);
+
+  --cor-perigo: #f08a70;
+  --cor-perigo-suave: #3a211b;
+  --cor-alerta-sucesso-suave: #1f3324;
+
+  --cor-progresso-trilha: #33413a;
+  --cor-progresso: #7fae7f;
+
+  --sombra-capa: 1px 5px 12px rgba(0, 0, 0, 0.45);
+  --sombra-janela: 0 20px 50px rgba(0, 0, 0, 0.5);
+}

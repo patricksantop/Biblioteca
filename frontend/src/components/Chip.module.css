@@ -1,0 +1,27 @@
+/* Nó 2:330 */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 29px;
+  padding: 0 11px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--cor-superficie-suave);
+  color: var(--cor-texto-secundario);
+  font-size: var(--texto-11);
+  font-weight: var(--fonte-peso-medium);
+  white-space: nowrap;
+}
+
+.clicavel {
+  cursor: pointer;
+}
+
+.clicavel:hover {
+  border-color: var(--cor-progresso-trilha);
+}
+
+.selecionado {
+  background: var(--cor-nav-ativo-texto);
+  color: var(--cor-fundo);
+}

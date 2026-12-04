@@ -1,0 +1,68 @@
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  border: 0;
+  border-radius: var(--raio-botao);
+  font-size: var(--texto-13);
+  font-weight: var(--fonte-peso-semibold);
+  line-height: 1.5;
+  white-space: nowrap;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.15s;
+}
+
+.botao:hover {
+  text-decoration: none;
+}
+
+.botao:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.primario {
+  background: var(--cor-acao);
+  color: var(--cor-sobre-acao);
+}
+
+.primario:hover:not(:disabled) {
+  background: var(--cor-acao-hover);
+}
+
+.secundario {
+  background: var(--cor-superficie-suave);
+  color: var(--cor-texto-sucesso);
+}
+
+.secundario:hover:not(:disabled) {
+  background: var(--cor-nav-ativo);
+}
+
+/* "Explore book" do banner (nó 2:165) */
+.claro {
+  background: var(--cor-superficie);
+  color: var(--cor-nav-ativo-texto);
+  border-radius: 8px;
+  padding: 11px 17px;
+  font-size: var(--texto-12);
+}
+
+.perigo {
+  background: var(--cor-perigo-suave);
+  color: var(--cor-perigo);
+}
+
+.perigo:hover:not(:disabled) {
+  background: var(--cor-perigo);
+  color: var(--cor-sobre-acao);
+}
+
+.compacto {
+  padding: 7px 12px;
+  font-size: var(--texto-12);
+  border-radius: 7px;
+}

@@ -1,0 +1,42 @@
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 176px;
+  color: inherit;
+}
+
+.cartao:hover {
+  text-decoration: none;
+}
+
+.cartao:hover .titulo {
+  color: var(--cor-acao);
+}
+
+.titulo {
+  margin-top: 4px;
+  font-size: var(--texto-13);
+  font-weight: var(--fonte-peso-semibold);
+  line-height: 1.35;
+  color: var(--cor-texto);
+}
+
+.autor {
+  font-size: var(--texto-11);
+  color: var(--cor-texto-suave);
+}
+
+.disponivel,
+.indisponivel {
+  font-size: var(--texto-11);
+  font-weight: var(--fonte-peso-medium);
+}
+
+.disponivel {
+  color: var(--cor-texto-sucesso);
+}
+
+.indisponivel {
+  color: var(--cor-perigo);
+}

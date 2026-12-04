@@ -1,0 +1,41 @@
+.pagina {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-banner);
+  background: var(--cor-superficie);
+}
+
+.cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.titulo {
+  font-family: var(--fonte-serifa);
+  font-size: 28px;
+  font-weight: var(--fonte-peso-regular);
+  color: var(--cor-texto-marca);
+}
+
+.subtitulo,
+.rodape {
+  font-size: var(--texto-13);
+  color: var(--cor-texto-suave);
+}
+
+.rodape {
+  text-align: center;
+}

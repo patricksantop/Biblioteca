@@ -1,0 +1,6 @@
+.mensagem {
+  padding: 40px 0;
+  text-align: center;
+  font-size: var(--texto-13);
+  color: var(--cor-texto-suave);
+}

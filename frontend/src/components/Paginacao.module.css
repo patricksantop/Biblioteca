@@ -1,0 +1,11 @@
+.paginacao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-item);
+}
+
+.posicao {
+  font-size: var(--texto-12);
+  color: var(--cor-texto-suave);
+}

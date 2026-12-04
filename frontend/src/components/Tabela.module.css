@@ -1,0 +1,53 @@
+/* Tabelas das telas de admin (não existem no Figma; seguem os tokens). */
+.envoltorio {
+  overflow-x: auto;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-cartao);
+  background: var(--cor-superficie);
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--texto-13);
+}
+
+.tabela th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: var(--texto-10);
+  font-weight: var(--fonte-peso-semibold);
+  letter-spacing: var(--sobretitulo-espacamento);
+  text-transform: uppercase;
+  color: var(--cor-texto-suave);
+  background: var(--cor-barra-lateral);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.tabela td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--cor-borda);
+  vertical-align: middle;
+}
+
+.tabela tr:last-child td {
+  border-bottom: 0;
+}
+
+.secundario {
+  font-size: var(--texto-11);
+  color: var(--cor-texto-suave);
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--espaco-item);
+}

@@ -1,0 +1,19 @@
+.secao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-bloco);
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.titulo {
+  font-size: var(--texto-21);
+  font-weight: var(--fonte-peso-semibold);
+  line-height: 1.35;
+  color: var(--cor-texto);
+}

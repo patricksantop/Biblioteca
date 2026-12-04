@@ -1,0 +1,17 @@
+.fato {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.valor {
+  font-size: var(--texto-17);
+  font-weight: var(--fonte-peso-semibold);
+  color: var(--cor-texto);
+  line-height: 1.5;
+}
+
+.legenda {
+  font-size: var(--texto-10);
+  color: var(--cor-texto-suave);
+}

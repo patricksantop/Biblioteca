@@ -1,0 +1,78 @@
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-item);
+}
+
+/* Inspirado no nó 2:226 ("Continue reading") */
+.cartao {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 20px;
+  border-radius: var(--raio-cartao);
+  background: var(--cor-superficie-destaque);
+}
+
+.detalhes {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.linhaTitulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.titulo {
+  font-family: var(--fonte-serifa);
+  font-size: 20px;
+  color: var(--cor-texto-marca);
+}
+
+.datas {
+  font-size: var(--texto-12);
+  color: var(--cor-texto-secundario);
+}
+
+.prazo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 360px;
+  font-size: var(--texto-11);
+  color: var(--cor-texto-suave);
+  white-space: nowrap;
+}
+
+.historico {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--cor-borda);
+}
+
+.historico li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--cor-borda);
+  font-size: var(--texto-13);
+}
+
+.historico span {
+  color: var(--cor-texto-suave);
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .cartao {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,13 @@
+/* Nó 2:177 */
+.prateleira {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 176px);
+  justify-content: space-between;
+  gap: 36px 24px;
+}
+
+@media (max-width: 768px) {
+  .prateleira {
+    justify-content: center;
+  }
+}

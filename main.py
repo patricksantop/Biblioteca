@@ -1,12 +1,29 @@
+# Rodar: uvicorn main:app --reload
+import os
+
+from dotenv import load_dotenv
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 
-# para roar o codigo: uvicorn main:app --reload
+from routers import auth, catalogo, emprestimos, livros, usuarios
 
-app = FastAPI()
+load_dotenv()
 
-from auth_routes import auth_router
-from order_routes import order_router
+app = FastAPI(title="Biblioteca virtual")
 
-#dizendo para o nosso app usar as rotas definidas dentro do auth_routes.py e order_routes.py
-app.include_router(auth_router)
-app.include_router(order_router)
+# Só o frontend (Vite) pode chamar a API pelo navegador.
+ORIGENS_FRONTEND = os.getenv(
+    "ORIGENS_FRONTEND", "http://localhost:5173,http://127.0.0.1:5173"
+).split(",")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=ORIGENS_FRONTEND,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+app.include_router(auth.router)
+app.include_router(usuarios.router)
+app.include_router(livros.router)
+app.include_router(catalogo.router)
+app.include_router(emprestimos.router)

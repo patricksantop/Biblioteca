@@ -1,0 +1,8 @@
+.perfil {
+  padding: 7px 10px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 7px;
+  background: var(--cor-campo);
+  font-size: var(--texto-12);
+  cursor: pointer;
+}

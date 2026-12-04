@@ -1,0 +1,20 @@
+.aviso {
+  padding: 11px 14px;
+  border-radius: var(--raio-campo);
+  font-size: var(--texto-13);
+}
+
+.erro {
+  background: var(--cor-perigo-suave);
+  color: var(--cor-perigo);
+}
+
+.sucesso {
+  background: var(--cor-alerta-sucesso-suave);
+  color: var(--cor-texto-sucesso);
+}
+
+.info {
+  background: var(--cor-campo);
+  color: var(--cor-texto-secundario);
+}

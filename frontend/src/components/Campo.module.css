@@ -1,0 +1,44 @@
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rotulo {
+  font-size: var(--texto-12);
+  font-weight: var(--fonte-peso-semibold);
+  color: var(--cor-texto-secundario);
+}
+
+.controle {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid transparent;
+  border-radius: var(--raio-campo);
+  background: var(--cor-campo);
+  font-size: var(--texto-14);
+  color: var(--cor-texto);
+}
+
+.controle:focus {
+  outline: none;
+  border-color: var(--cor-acao);
+  box-shadow: 0 0 0 3px var(--cor-foco);
+}
+
+.controle[aria-invalid="true"] {
+  border-color: var(--cor-perigo);
+}
+
+.ajuda,
+.erro {
+  font-size: var(--texto-11);
+}
+
+.ajuda {
+  color: var(--cor-texto-suave);
+}
+
+.erro {
+  color: var(--cor-perigo);
+}

@@ -1,0 +1,69 @@
+/* Medidas do Figma (nó 2:179) em escala 1; --escala ajusta para outros tamanhos. */
+.capa {
+  width: calc(176px * var(--escala));
+  aspect-ratio: 176 / 222;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(8px * var(--escala));
+  padding: calc(17px * var(--escala)) calc(17px * var(--escala)) calc(16px * var(--escala));
+  overflow: hidden;
+  background: var(--capa-fundo);
+  color: var(--capa-tinta);
+  border-radius: var(--raio-capa);
+  box-shadow: var(--sombra-capa);
+  text-align: center;
+}
+
+.autor {
+  width: 100%;
+  font-size: calc(8px * var(--escala));
+  font-weight: var(--fonte-peso-medium);
+  letter-spacing: calc(1px * var(--escala));
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.filete {
+  width: 74%;
+  height: max(1px, calc(1px * var(--escala)));
+  background: var(--capa-tinta);
+  opacity: 0.4;
+}
+
+.titulo {
+  font-family: var(--fonte-serifa);
+  font-size: calc(23px * var(--escala));
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+/* Títulos compridos encolhem para caber em até 3 linhas (o Figma usa 18px em "The Metamorphosis"). */
+.tituloMedio {
+  font-size: calc(19px * var(--escala));
+}
+
+.tituloLongo {
+  font-size: calc(15px * var(--escala));
+}
+
+.ornamento {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  font-family: var(--fonte-serifa);
+  font-style: italic;
+  font-size: calc(55px * var(--escala));
+  line-height: 1;
+  opacity: 0.72;
+}
+
+.colecao {
+  font-size: calc(6px * var(--escala));
+  font-weight: var(--fonte-peso-medium);
+  letter-spacing: calc(1.3px * var(--escala));
+  text-transform: uppercase;
+}

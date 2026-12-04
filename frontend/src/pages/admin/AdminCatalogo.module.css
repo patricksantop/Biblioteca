@@ -1,0 +1,33 @@
+.abas {
+  display: flex;
+  gap: 8px;
+}
+
+.novo,
+.linhaForm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.entrada {
+  flex: 1;
+  min-width: 200px;
+  padding: 11px 14px;
+  border: 1px solid transparent;
+  border-radius: var(--raio-campo);
+  background: var(--cor-campo);
+  font-size: var(--texto-13);
+}
+
+.entrada:focus {
+  outline: none;
+  border-color: var(--cor-acao);
+  box-shadow: 0 0 0 3px var(--cor-foco);
+}
+
+.busca {
+  flex: 0 1 240px;
+  margin-left: auto;
+}

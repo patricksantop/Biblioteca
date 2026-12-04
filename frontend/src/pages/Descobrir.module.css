@@ -1,0 +1,34 @@
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.disponiveis {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  font-size: var(--texto-12);
+  color: var(--cor-texto-secundario);
+  cursor: pointer;
+}
+
+/* Nó 2:8 */
+.rodape {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 15px;
+  font-size: var(--texto-11);
+  color: var(--cor-texto-suave);
+}
+
+.rodapeSobretitulo {
+  font-size: 9px;
+  font-weight: var(--fonte-peso-medium);
+  letter-spacing: var(--sobretitulo-espacamento);
+  text-transform: uppercase;
+}

@@ -1,0 +1,39 @@
+.busca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 268px;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid transparent;
+  border-radius: var(--raio-campo);
+  background: var(--cor-campo);
+}
+
+.busca:focus-within {
+  border-color: var(--cor-acao);
+  box-shadow: 0 0 0 3px var(--cor-foco);
+}
+
+.busca input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  font-size: var(--texto-12);
+  color: var(--cor-texto);
+}
+
+.busca input::placeholder {
+  color: var(--cor-texto-suave);
+}
+
+.busca input:focus {
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .busca {
+    width: 100%;
+  }
+}

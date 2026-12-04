@@ -1,0 +1,47 @@
+.botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 0 0 14px;
+  border: 0;
+  background: none;
+  font-size: var(--texto-12);
+  font-weight: var(--fonte-peso-medium);
+  color: var(--cor-texto-secundario);
+  cursor: pointer;
+}
+
+.trilho {
+  position: relative;
+  width: 30px;
+  height: 17px;
+  border-radius: 999px;
+  background: var(--cor-progresso-trilha);
+  transition: background-color 0.15s;
+}
+
+.bolinha {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--cor-superficie);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s;
+}
+
+.botao[aria-checked="true"] .trilho {
+  background: var(--cor-progresso);
+}
+
+.botao[aria-checked="true"] .bolinha {
+  transform: translateX(13px);
+}
+
+@media (max-width: 768px) {
+  .botao {
+    padding-left: 0;
+  }
+}
