@@ -1,7 +1,7 @@
 # Biblioteca virtual
 
 Aplicação web de uma biblioteca virtual: catálogo de livros, empréstimos e devoluções, com
-login e três perfis de acesso (leitor, admin e superadmin). Projeto da disciplina de Banco de Dados.
+login e três perfis de acesso (leitor, admin e superadmin). Projeto da disciplina Laboratório de Banco de Dados.
 
 - **Frontend:** React + Vite (pasta `frontend/`)
 - **Backend:** Python, FastAPI, SQLAlchemy 2 e psycopg 3
